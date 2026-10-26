@@ -139,3 +139,10 @@ unsetopt pathdirs
 
 # Added by Antigravity CLI installer
 export PATH="/home/isaac/.local/bin:$PATH"
+
+# bun completions
+[ -s "/home/isaac/.bun/_bun" ] && source "/home/isaac/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

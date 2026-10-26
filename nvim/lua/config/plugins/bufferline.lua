@@ -14,12 +14,12 @@ local function set_window_highlights()
         b = math.floor(b * ACTIVE_WINDOW_DIM_FACTOR)
 
         local dimmed_bg = r * 65536 + g * 256 + b
-        vim.api.nvim_set_hl(0, "ActiveWindow", { bg = dimmed_bg })
+        vim.api.nvim_set_hl(0, "ActiveWindow", { fg = normal_hl.fg, bg = dimmed_bg })
     else
-        vim.api.nvim_set_hl(0, "ActiveWindow", { bg = "#0d0d0d" })
+        vim.api.nvim_set_hl(0, "ActiveWindow", { fg = normal_hl.fg, bg = "#0d0d0d" })
     end
 
-    vim.api.nvim_set_hl(0, "InactiveWindow", { bg = normal_hl.bg })
+    vim.api.nvim_set_hl(0, "InactiveWindow", { fg = normal_hl.fg, bg = normal_hl.bg })
 end
 
 -- Apply highlights on colorscheme change
