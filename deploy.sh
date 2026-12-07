@@ -26,11 +26,13 @@ deploy_linux() {
     echo "Deploying Linux configs..."
     mkdir -p ~/.config/nvim
     mkdir -p ~/.vim/undodir
+    mkdir -p ~/.gemini/config
 
     link_file "$DOTFILES_DIR/zsh/.zshrc" ~/.zshrc
     link_file "$DOTFILES_DIR/zsh/.p10k.zsh" ~/.p10k.zsh
     link_file "$DOTFILES_DIR/nvim" ~/.config/nvim
     link_file "$DOTFILES_DIR/vimrc/.vimrc" ~/.vimrc
+    link_file "$DOTFILES_DIR/gemini/GEMINI.md" ~/.gemini/config/GEMINI.md
 }
 
 deploy_windows() {
